@@ -10,6 +10,7 @@ Project: EnAble continues to compete in Science Fairs and has so far won:
 - SUSEF 2022 Mechanical and Electrical Engineering: First Place
 - SUSEF 2022 Overall: Air Force Award
 - ISEF 2022: Finalist for the Society for Science 2022 International Science and Engineering Fair
+- SUSEF 2023 Robotics and Electrical Engineering: First Place
 
 Project: EnAble is now competing for the SUSEF 2023 Science Fair and will hopefully go on to the ISEF 2023 Fair in Dallas, Texas. The version being used for SUSEF 2023 and ISEF 2023 is v3. 
 
